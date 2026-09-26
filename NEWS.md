@@ -16,7 +16,7 @@ and patch by Junhyuk IM(S2W) and Seungyun Lee(S2W) <zeroboo@s2w.inc>.
 
 ** talkd no longer overflows a buffer when writing an announcement for a
 client whose IP address has a reverse DNS name longer than around 200
-characters.
+characters.  CVE-2026-19720
 Reported privately by Tristan Madani <tristan@talencesecurity.com>.
 
 ** rlogin, rlogind, and telnetd no longer use uninitialized sigaction
