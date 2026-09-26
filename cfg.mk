@@ -21,7 +21,7 @@ manual_title = GNU Networking Utilities
 guix = $(shell command -v guix > /dev/null && echo ,guix)
 bootstrap-tools = gnulib,autoconf,automake,bison,m4,makeinfo,help2man,make,gzip,tar$(guix)
 
-old_NEWS_hash = 2cb55e42445d74316d617f55e1427092
+old_NEWS_hash = 98c76059d791d5e44951554b6bf990d1
 
 translation_project_ =
 

@@ -39,7 +39,7 @@ include credentials in
 <https://lists.gnu.org/r/bug-inetutils/2026-03/msg00048.html>.
 
 ** telnet no longer leaks the value of unexported environment variables
-to servers sending the NEW-ENVIRON SEND USERVAR command.
+to servers sending the NEW-ENVIRON SEND USERVAR command.  CVE-2026-32772
 Reported by Justin Swartz in
 <https://www.openwall.com/lists/oss-security/2026/03/13/1>.
 
