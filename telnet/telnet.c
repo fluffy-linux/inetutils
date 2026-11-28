@@ -63,7 +63,7 @@
 #include "types.h"
 #include "general.h"
 
-#ifdef HAVE_TERMCAP_TGETENT
+#if 1
 # include <termcap.h>
 #elif defined HAVE_CURSES_TGETENT
 # include <curses.h>
